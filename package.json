@@ -81,7 +81,7 @@
   },
   "dependencies": {
     "@github/copilot": "^1.0.94",
-    "@github/copilot-sdk": "^1.0.18",
+    "@github/copilot-sdk": "^1.0.34",
     "@radix-ui/react-collapsible": "^1.1.21",
     "@radix-ui/react-dialog": "^1.2.0",
     "@radix-ui/react-popover": "^1.2.0",
